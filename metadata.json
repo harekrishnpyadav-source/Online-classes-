@@ -1,0 +1,6 @@
+{
+  "name": "Ideal Path",
+  "description": "Online coaching platform for Bihar Board Class 10 students with live classes, recorded lectures, PDF notes, announcements, course fees, and role-based admin & student dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

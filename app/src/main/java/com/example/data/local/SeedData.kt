@@ -1,0 +1,233 @@
+package com.example.data.local
+
+import com.example.data.model.MaterialCategories
+
+object SeedData {
+    val defaultCourses: List<CourseEntity> = listOf(
+        CourseEntity(
+            name = "Class 10 Complete Board Batch (All Subjects)",
+            nameHi = "कक्षा 10 संपूर्ण बोर्ड बैच (सभी विषय)",
+            description = "Full-year Bihar Board Class 10 preparation covering Mathematics, Science, Social Science, Hindi, English, Sanskrit, Urdu & Optional subjects with live classes, recordings, PDF notes, and model papers.",
+            subjectIdsCsv = "math,science,social,hindi,english,sanskrit,urdu,optional",
+            feeInr = 2499,
+            durationLabel = "Full Session 2026-27",
+        ),
+        CourseEntity(
+            name = "Math & Science Mastery Pack",
+            nameHi = "गणित एवं विज्ञान मास्टरी पैक",
+            description = "Focused conceptual classes, numerical practice sets, theorem revisions, and solved question banks for scoring 95+ in Bihar Board.",
+            subjectIdsCsv = "math,science",
+            feeInr = 1299,
+            durationLabel = "6 Months Intensive",
+        ),
+        CourseEntity(
+            name = "Board Crash Revision & Model Paper Series",
+            nameHi = "बोर्ड क्रैश रिवीजन और मॉडल पेपर सीरीज",
+            description = "Previous-year question paper analysis, Bihar Board official-style model sets, and high-weightage important subjective & objective questions.",
+            subjectIdsCsv = "math,science,social,hindi,english,sanskrit",
+            feeInr = 699,
+            durationLabel = "Exam Special",
+        ),
+    )
+
+    val defaultAnnouncements: List<AnnouncementEntity> = listOf(
+        AnnouncementEntity(
+            title = "Welcome to Ideal Path Online Coaching",
+            body = "Bihar Board Class 10 complete curriculum is now live! Explore all 8 subjects, practice chapter-wise MCQs, and watch for upcoming live classes.",
+            category = "Welcome",
+            isUrgent = true,
+        ),
+        AnnouncementEntity(
+            title = "Weekly Objective Test Schedule",
+            body = "Attempt Mathematics (Real Numbers & Trigonometry) and Science (Light & Electricity) practice quizzes in the Notes & Tests tab every Sunday.",
+            category = "Test Series",
+            isUrgent = false,
+        ),
+    )
+
+    val defaultPracticeQuestions: List<PracticeQuestionEntity> = listOf(
+        // Mathematics
+        PracticeQuestionEntity(
+            subjectId = "math",
+            chapterName = "Real Numbers (वास्तविक संख्याएँ)",
+            questionEn = "If HCF(a, b) = 12 and a × b = 1800, then what is LCM(a, b)?",
+            questionHi = "यदि म.स.(a, b) = 12 और a × b = 1800 है, तो ल.स.(a, b) क्या होगा?",
+            optionsCsv = "150|120|180|200",
+            correctIndex = 0,
+            explanationEn = "HCF × LCM = a × b, so LCM = 1800 / 12 = 150.",
+            explanationHi = "म.स. × ल.स. = a × b, अतः ल.स. = 1800 / 12 = 150।",
+            isImportantQuestion = true,
+            answerEn = "State Euclid's division lemma and verify that HCF × LCM = Product of two positive integers.",
+            answerHi = "यूक्लिड विभाजन प्रमेयिका लिखें और सिद्ध करें कि म.स. × ल.स. = दोनों संख्याओं का गुणनफल।",
+        ),
+        PracticeQuestionEntity(
+            subjectId = "math",
+            chapterName = "Trigonometry (त्रिकोणमिति)",
+            questionEn = "What is the value of sin² 30° + cos² 30°?",
+            questionHi = "sin² 30° + cos² 30° का मान क्या है?",
+            optionsCsv = "0|1|1/2|√3/2",
+            correctIndex = 1,
+            explanationEn = "By the fundamental trigonometric identity, sin²θ + cos²θ = 1 for all angles θ.",
+            explanationHi = "त्रिकोणमितीय सर्वसमिका sin²θ + cos²θ = 1 के अनुसार इसका मान 1 होता है।",
+            isImportantQuestion = true,
+            answerEn = "Using a right triangle ABC right-angled at B, prove sin²θ + cos²θ = 1 by Pythagoras theorem.",
+            answerHi = "पाइथागोरस प्रमेय का उपयोग करके समकोण त्रिभुज ABC में सिद्ध करें कि sin²θ + cos²θ = 1।",
+        ),
+        PracticeQuestionEntity(
+            subjectId = "math",
+            chapterName = "Quadratic Equations (द्विघात समीकरण)",
+            questionEn = "For a quadratic equation ax² + bx + c = 0 to have equal real roots, the discriminant D must be:",
+            questionHi = "द्विघात समीकरण ax² + bx + c = 0 के मूल समान और वास्तविक होने के लिए विविक्तकर D होना चाहिए:",
+            optionsCsv = "D > 0|D < 0|D = 0|D ≥ 1",
+            correctIndex = 2,
+            explanationEn = "When b² - 4ac = 0, both roots equal -b / (2a).",
+            explanationHi = "जब b² - 4ac = 0 होता है, तो दोनों मूल बराबर (-b/2a) होते हैं।",
+        ),
+        // Science
+        PracticeQuestionEntity(
+            subjectId = "science",
+            chapterName = "Light: Reflection & Refraction (प्रकाश: परावर्तन तथा अपवर्तन)",
+            questionEn = "Which mirror is commonly used by dentists to see a magnified image of teeth?",
+            questionHi = "दंत चिकित्सक दाँतों का बड़ा प्रतिबिंब देखने के लिए किस दर्पण का उपयोग करते हैं?",
+            optionsCsv = "Convex mirror|Concave mirror|Plane mirror|Bifocal lens",
+            correctIndex = 1,
+            explanationEn = "A concave mirror forms a virtual, erect, and magnified image when the object is between pole and focus.",
+            explanationHi = "अवतल दर्पण ध्रुव और फोकस के बीच रखी वस्तु का सीधा और बड़ा प्रतिबिंब बनाता है।",
+            isImportantQuestion = true,
+            answerEn = "Draw a neat ray diagram showing image formation by a concave mirror when the object is placed between F and P.",
+            answerHi = "जब वस्तु फोकस (F) और ध्रुव (P) के बीच हो, तो अवतल दर्पण द्वारा बने प्रतिबिंब का किरण आरेख बनाएँ।",
+        ),
+        PracticeQuestionEntity(
+            subjectId = "science",
+            chapterName = "Electricity (विद्युत)",
+            questionEn = "What is the SI unit of electrical resistance?",
+            questionHi = "विद्युत प्रतिरोध का SI मात्रक क्या है?",
+            optionsCsv = "Ampere|Volt|Ohm|Watt",
+            correctIndex = 2,
+            explanationEn = "Electrical resistance R = V / I is measured in Ohm (Ω).",
+            explanationHi = "विद्युत प्रतिरोध (R = V/I) का मात्रक ओम (Ω) होता है।",
+            isImportantQuestion = true,
+            answerEn = "State Ohm's law and derive the formula for equivalent resistance of three resistors connected in parallel.",
+            answerHi = "ओम का नियम लिखें और समानांतर क्रम में जुड़े तीन प्रतिरोधों का समतुल्य प्रतिरोध निकालें।",
+        ),
+        PracticeQuestionEntity(
+            subjectId = "science",
+            chapterName = "Chemical Reactions & Equations (रासायनिक अभिक्रियाएँ)",
+            questionEn = "What is the pH value of a neutral aqueous solution at 25°C?",
+            questionHi = "25°C पर उदासीन जलीय विलयन का pH मान क्या होता है?",
+            optionsCsv = "0|5|7|14",
+            correctIndex = 2,
+            explanationEn = "Pure water / neutral solution has pH 7; acids < 7 and bases > 7.",
+            explanationHi = "उदासीन विलयन का pH मान 7 होता है; अम्ल का 7 से कम और क्षार का 7 से अधिक।",
+        ),
+        // Social Science
+        PracticeQuestionEntity(
+            subjectId = "social",
+            chapterName = "Nationalism in India (भारत में राष्ट्रवाद)",
+            questionEn = "In which year did Mahatma Gandhi lead the Champaran Satyagraha in Bihar?",
+            questionHi = "महात्मा गांधी ने बिहार में चंपारण सत्याग्रह किस वर्ष शुरू किया था?",
+            optionsCsv = "1915|1917|1919|1921",
+            correctIndex = 1,
+            explanationEn = "Champaran Satyagraha (1917) was Gandhi's first major satyagraha movement in India supporting indigo farmers.",
+            explanationHi = "1917 का चंपारण सत्याग्रह नील किसानों के समर्थन में गांधीजी का भारत में पहला सत्याग्रह था।",
+            isImportantQuestion = true,
+            answerEn = "Explain the causes and significance of the Champaran Satyagraha of 1917 in the Indian freedom struggle.",
+            answerHi = "भारतीय स्वतंत्रता संग्राम में 1917 के चंपारण सत्याग्रह के कारणों और महत्व की व्याख्या करें।",
+        ),
+        PracticeQuestionEntity(
+            subjectId = "social",
+            chapterName = "Resources & Development (संसाधन एवं विकास)",
+            questionEn = "Which soil is most suitable for cotton cultivation in India?",
+            questionHi = "भारत में कपास की खेती के लिए कौन-सी मिट्टी सबसे उपयुक्त मानी जाती है?",
+            optionsCsv = "Black soil (Regur)|Desert soil|Laterite soil|Mountain soil",
+            correctIndex = 0,
+            explanationEn = "Black soil (Regur) holds moisture well and is rich in calcium carbonate and magnesium.",
+            explanationHi = "काली मिट्टी (रेगुर) नमी धारण करने में सक्षम होती है और कपास के लिए सर्वोत्तम है।",
+        ),
+        // Hindi
+        PracticeQuestionEntity(
+            subjectId = "hindi",
+            chapterName = "श्रम विभाजन और जाति प्रथा",
+            questionEn = "'Shram Vibhajan aur Jati Pratha' was authored by:",
+            questionHi = "'श्रम विभाजन और जाति प्रथा' पाठ के लेखक कौन हैं?",
+            optionsCsv = "भीमराव आंबेडकर|नलिन विलोचन शर्मा|हजारी प्रसाद द्विवेदी|अमरकांत",
+            correctIndex = 0,
+            explanationEn = "Dr. Bhimrao Ambedkar authored the essay 'Annihilation of Caste', from which this chapter is adapted.",
+            explanationHi = "यह पाठ डॉ. भीमराव आंबेडकर के प्रसिद्ध भाषण का हिन्दी अनुवाद है।",
+            isImportantQuestion = true,
+            answerEn = "लेखक ने जाति प्रथा को श्रम विभाजन का स्वाभाविक रूप क्यों नहीं माना है?",
+            answerHi = "लेखक ने जाति प्रथा को श्रम विभाजन का स्वाभाविक रूप क्यों नहीं माना है? संक्षेप में उत्तर दें।",
+        ),
+        // English
+        PracticeQuestionEntity(
+            subjectId = "english",
+            chapterName = "The Pace for Living",
+            questionEn = "Who is the author of 'The Pace for Living'?",
+            questionHi = "'The Pace for Living' के लेखक कौन हैं?",
+            optionsCsv = "R. C. Hutchinson|Mahadevi Verma|Joan Lexau|Satyajit Ray",
+            correctIndex = 0,
+            explanationEn = "R. C. Hutchinson humorously describes how modern life has become faster than human thinking.",
+            explanationHi = "R. C. Hutchinson ने आधुनिक जीवन की तेज रफ्तार का वर्णन किया है।",
+            isImportantQuestion = true,
+            answerEn = "How does the writer classify himself among thinkers? Explain briefly.",
+            answerHi = "लेखक ने खुद को किस प्रकार का विचारक माना है? संक्षेप में लिखें।",
+        ),
+        // Sanskrit
+        PracticeQuestionEntity(
+            subjectId = "sanskrit",
+            chapterName = "पाटलिपुत्रवैभवम् (Pataliputra Vaibhavam)",
+            questionEn = "Which ancient city is now known as Patna?",
+            questionHi = "पाटलिपुत्र आज किस नाम से जाना जाता है?",
+            optionsCsv = "गया|पटना|वैशाली|नालंदा",
+            correctIndex = 1,
+            explanationEn = "Pataliputra is the historic capital city now called Patna, Bihar.",
+            explanationHi = "प्राचीन पाटलिपुत्र ही आज बिहार की राजधानी पटना है।",
+            isImportantQuestion = true,
+            answerEn = "पाटलिपुत्रवैभवम् पाठ के आधार पर पटना के ऐतिहासिक महत्व का वर्णन करें।",
+            answerHi = "पाटलिपुत्रवैभवम् पाठ के आधार पर पटना के ऐतिहासिक महत्व का पाँच वाक्यों में वर्णन करें।",
+        ),
+        // Urdu
+        PracticeQuestionEntity(
+            subjectId = "urdu",
+            chapterName = "Bhabhi Jaan (Sohail Azimabadi)",
+            questionEn = "Who wrote the short story 'Bhabhi Jaan'?",
+            questionHi = "'भाभी जान' कहानी के लेखक कौन हैं?",
+            optionsCsv = "Sohail Azimabadi|Premchand|Ghalib|Iqbal",
+            correctIndex = 0,
+            explanationEn = "'Bhabhi Jaan' is a celebrated Urdu afsana authored by Sohail Azimabadi.",
+            explanationHi = "'भाभी जान' सोहैल अजीमाबादी का प्रसिद्ध उर्दू अफ़साना है।",
+        ),
+        // Optional
+        PracticeQuestionEntity(
+            subjectId = "optional",
+            chapterName = "Computer Science: Basics & Hardware",
+            questionEn = "Which unit is known as the brain of the computer?",
+            questionHi = "कंप्यूटर का मस्तिष्क किसे कहा जाता है?",
+            optionsCsv = "CPU|RAM|Monitor|Printer",
+            correctIndex = 0,
+            explanationEn = "The Central Processing Unit (CPU) executes instructions and coordinates computer operations.",
+            explanationHi = "सेंट्रल प्रोसेसिंग यूनिट (CPU) सभी गणनाओं और निर्देशों का संचालन करता है।",
+        ),
+    )
+
+    val defaultSyllabusMaterials: List<StudyMaterialEntity> = listOf(
+        StudyMaterialEntity(
+            subjectId = "math",
+            chapterName = "Real Numbers (वास्तविक संख्याएँ)",
+            title = "Bihar Board Class 10 Math Syllabus & Formula Guide",
+            category = MaterialCategories.STUDY_MATERIAL,
+            fileUri = "",
+            fileSizeLabel = "Syllabus Outline",
+            isFreePreview = true,
+        ),
+        StudyMaterialEntity(
+            subjectId = "science",
+            chapterName = "Light: Reflection & Refraction (प्रकाश: परावर्तन तथा अपवर्तन)",
+            title = "Science Board Blueprint & Key Formula Sheet",
+            category = MaterialCategories.MODEL_PAPER,
+            fileUri = "",
+            fileSizeLabel = "Blueprint",
+            isFreePreview = true,
+        ),
+    )
+}

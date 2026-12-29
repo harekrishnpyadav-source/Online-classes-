@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Ideal Path</string>
+    <string name="brand_full_name">Ideal Path Online Coaching</string>
+    <string name="brand_tagline_en">Bihar Board Class 10 Complete Preparation</string>
+    <string name="brand_tagline_hi">बिहार बोर्ड कक्षा 10 की संपूर्ण तैयारी</string>
+    <string name="admin_authorized_email">harekrishnpyadav@gmail.com</string>
+    <string name="support_email">harekrishnpyadav@gmail.com</string>
+    <string name="support_phone">+91 98765 43210</string>
+    <string name="local_mode_notice_en">Stored securely on this device. Cloud sync and remote live broadcast require Firebase/streaming setup.</string>
+    <string name="local_mode_notice_hi">डेटा इस डिवाइस पर सुरक्षित संग्रहीत है। क्लाउड सिंक और रिमोट लाइव प्रसारण के लिए बैकएंड सेटअप आवश्यक है।</string>
+    <string name="notification_channel_name">Announcements</string>
+    <string name="notification_channel_desc">Updates and important alerts from Ideal Path Online Coaching</string>
+</resources>
